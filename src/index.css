@@ -1,0 +1,24 @@
+
+@import "tailwindcss";
+
+@theme {
+  --color-background: #050505;
+  --color-surface: #121212;
+  --color-elevated: #1A1A1A;
+
+  --color-gold: #D4AF37;
+  --color-gold-light: #F1CB7E;
+
+  --color-main-text: #F5F0E6;
+  --color-muted: #9A9488;
+
+  --color-success: #3DCF8E;
+  --color-warning: #F4A62A;
+  --color-error: #E05A5A;
+}
+
+body {
+  margin: 0;
+  background: #050505;
+  color: #F5F0E6;
+}
