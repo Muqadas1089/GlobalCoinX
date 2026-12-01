@@ -1,5 +1,5 @@
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 
@@ -13,6 +13,27 @@ const navLinks = [
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const coinRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const coin = coinRef.current;
+
+    if (!coin) return;
+
+    const animation = coin.animate(
+      [
+        { transform: "rotateY(0deg)" },
+        { transform: "rotateY(360deg)" },
+      ],
+      {
+        duration: 3000,
+        iterations: Infinity,
+        easing: "linear",
+      }
+    );
+
+    return () => animation.cancel();
+  }, []);
 
   const linkStyle = ({ isActive }: { isActive: boolean }) =>
     `text-sm font-medium transition duration-200 ${
@@ -26,8 +47,20 @@ function Navbar() {
 
         {/* Brand Logo */}
         <Link to="/" className="flex shrink-0 items-center gap-2">
-          <div className="flex h-10 w-10 items-center justify-center rounded-full border-2 border-gold bg-gradient-to-br from-[#F1CB7E] via-gold to-[#8C6417] shadow-[0_0_12px_rgba(212,175,55,0.3)]">
-            <span className="text-2xl font-black text-black">G</span>
+
+          <div
+            ref={coinRef}
+            className="relative flex h-10 w-10 items-center justify-center rounded-full will-change-transform [transform-style:preserve-3d]"
+          >
+            {/* Front Side */}
+            <div className="absolute inset-0 flex items-center justify-center rounded-full border-2 border-[#F1CB7E] bg-gradient-to-br from-[#F1CB7E] via-[#D4AF37] to-[#8C6417] shadow-[inset_0_0_5px_rgba(0,0,0,0.4),0_0_12px_rgba(212,175,55,0.3)] [backface-visibility:hidden]">
+              <span className="text-2xl font-black text-black">G</span>
+            </div>
+
+            {/* Back Side */}
+            <div className="absolute inset-0 flex items-center justify-center rounded-full border-2 border-[#F1CB7E] bg-gradient-to-br from-[#8C6417] via-[#D4AF37] to-[#F1CB7E] shadow-[inset_0_0_5px_rgba(0,0,0,0.4),0_0_12px_rgba(212,175,55,0.3)] [transform:rotateY(180deg)] [backface-visibility:hidden]">
+              <span className="text-2xl font-black text-black">G</span>
+            </div>
           </div>
 
           <span className="text-xl font-bold tracking-tight text-main-text sm:text-2xl">
