@@ -1,7 +1,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { ShieldCheck, ArrowRight, Eye, EyeOff, UserRound } from "lucide-react";
+import { ArrowRight, Eye, EyeOff, UserRound } from "lucide-react";
 
 function Login() {
   const [showPassword, setShowPassword] = useState(false);

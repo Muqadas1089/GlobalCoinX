@@ -13,7 +13,6 @@ import {
   CircleDollarSign,
   Activity,
   UserRound,
-  ArrowDownLeft,
 } from "lucide-react";
 import { Link } from "react-router-dom";
 
