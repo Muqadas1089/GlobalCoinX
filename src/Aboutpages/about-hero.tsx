@@ -15,7 +15,7 @@ import Reveal from "../components/reveal";
 
 function AboutHero() {
   return (
-    <section className="relative isolate overflow-hidden px-5 pb-24 pt-36 sm:px-8 lg:px-12 lg:pb-32">
+    <section className="relative isolate overflow-hidden px-5 pb-24 pt-24 sm:px-8 sm:pt-28 lg:px-12 lg:pb-32">
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_30%,rgba(212,175,55,0.14),transparent_60%)]" />
       <div className="absolute -left-40 top-20 h-80 w-80 rounded-full bg-[#D4AF37]/10 blur-[120px]" />
       <div className="absolute -right-40 bottom-0 h-80 w-80 rounded-full bg-[#D4AF37]/10 blur-[120px]" />

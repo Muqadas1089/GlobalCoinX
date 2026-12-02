@@ -19,6 +19,7 @@ import {
   Circle,
   LogOut,
   AlertTriangle,
+  ShieldCheck,
 } from "lucide-react";
 
 const navigation = [
@@ -294,7 +295,15 @@ function MemberLayout() {
             </div>
           </div>
 
-          <div className="flex items-center gap-3 sm:gap-4">
+          <div className="flex items-center gap-2 sm:gap-4">
+            <NavLink
+              to="/admin"
+              className="flex items-center gap-2 rounded-xl border border-[#D4AF37]/40 bg-gradient-to-r from-[#D4AF37]/15 to-[#8C6417]/10 px-3 py-2.5 text-xs font-semibold text-[#F1CB7E] shadow-[0_0_15px_rgba(212,175,55,0.08)] transition hover:border-[#D4AF37] hover:bg-[#D4AF37]/20 sm:px-4 sm:text-sm"
+            >
+              <ShieldCheck size={17} />
+              <span>Admin Panel</span>
+            </NavLink>
+
             <div ref={notificationRef} className="relative">
               <button
                 type="button"
@@ -510,6 +519,15 @@ function MemberLayout() {
                     >
                       <Settings size={17} />
                       Account Settings
+                    </NavLink>
+
+                    <NavLink
+                      to="/admin"
+                      onClick={() => setAccountOpen(false)}
+                      className="flex items-center gap-3 rounded-lg px-3 py-3 text-sm font-semibold text-[#F1CB7E] transition hover:bg-[#D4AF37]/10"
+                    >
+                      <ShieldCheck size={17} />
+                      Admin Panel
                     </NavLink>
                   </div>
 
