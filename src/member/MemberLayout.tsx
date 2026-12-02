@@ -556,7 +556,7 @@ function MemberLayout() {
           </div>
         </header>
 
-        <main className="min-h-[calc(100vh-80px)] p-5 sm:p-8">
+        <main className="min-h-[calc(100vh-80px)] p-4 sm:p-6 lg:p-8">
           <Outlet />
         </main>
       </div>

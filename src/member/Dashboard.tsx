@@ -136,7 +136,7 @@ const quickLinks = [
 
 function Dashboard() {
   return (
-    <div className="space-y-8">
+    <div className="space-y-5 sm:space-y-6 lg:space-y-7">
 
       <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
         <div>

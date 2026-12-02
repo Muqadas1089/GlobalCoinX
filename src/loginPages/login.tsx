@@ -28,7 +28,7 @@ function Login() {
   }, []);
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-[#050505] px-4 py-12">
+    <div className="flex min-h-screen items-center justify-center bg-[#050505] px-4 py-8 sm:py-12">
       <div className="w-full max-w-md">
 
         <div className="mb-8 text-center">

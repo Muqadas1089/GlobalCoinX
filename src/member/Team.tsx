@@ -83,7 +83,7 @@ function Team() {
   };
 
   return (
-    <div className="space-y-7">
+    <div className="space-y-5 sm:space-y-6">
       <div>
         <p className="mb-2 text-sm text-[#9A9488]">Member Network</p>
         <h1 className="text-2xl font-bold text-[#F5F0E6] sm:text-3xl">

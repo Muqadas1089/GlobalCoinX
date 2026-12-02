@@ -9,7 +9,7 @@ import Reveal from "../components/reveal";
 
 function PackagesHero() {
   return (
-    <section className="relative isolate overflow-hidden bg-[#050505] px-5 pb-16 pt-4 sm:pt-8 lg:pb-20">
+    <section className="relative isolate overflow-hidden bg-[#050505] px-5 pb-12 pt-4 sm:pb-14 sm:pt-8 lg:pb-16">
       {/* Background */}
       <div className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute right-0 top-0 h-[550px] w-[550px] rounded-full bg-[#D4AF37]/[0.07] blur-[150px]" />
@@ -35,7 +35,7 @@ function PackagesHero() {
         </Reveal>
 
         {/* Main editorial layout */}
-        <div className="relative grid items-center gap-8 py-8 lg:grid-cols-[1.15fr_0.85fr] lg:gap-5 lg:py-10">
+        <div className="relative grid items-center gap-6 py-6 lg:grid-cols-[1.15fr_0.85fr] lg:gap-5 lg:py-8">
           <Reveal>
             <div className="relative z-10">
               <div className="mb-8 inline-flex items-center gap-2 rounded-full border border-[#D4AF37]/25 bg-[#D4AF37]/[0.06] px-4 py-2">

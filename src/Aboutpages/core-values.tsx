@@ -27,10 +27,10 @@ const values = [
 
 function CoreValues() {
   return (
-    <section className="relative border-y border-white/[0.06] bg-[#0B0B0B] px-5 py-24 sm:px-8 lg:px-12">
+    <section className="relative border-y border-white/[0.06] bg-[#0B0B0B] px-5 py-10 sm:px-8 sm:py-12 md:py-14 lg:px-12 lg:py-16 xl:py-20">
       <div className="mx-auto max-w-7xl">
         <Reveal>
-          <div className="mx-auto mb-16 max-w-2xl text-center">
+          <div className="mx-auto mb-10 max-w-2xl text-center sm:mb-12 lg:mb-14">
             <span className="text-xs font-bold uppercase tracking-[0.25em] text-[#D4AF37]">
               What Guides Us
             </span>

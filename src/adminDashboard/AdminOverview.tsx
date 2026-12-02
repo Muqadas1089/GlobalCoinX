@@ -122,7 +122,7 @@ function AdminOverview() {
   };
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-5 sm:space-y-6 lg:space-y-7">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
           <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#D4AF37]">

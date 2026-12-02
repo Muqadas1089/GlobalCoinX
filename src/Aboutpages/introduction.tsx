@@ -4,8 +4,8 @@ import Reveal from "../components/reveal";
 
 function Introduction() {
   return (
-    <section className="relative border-y border-white/[0.06] bg-[#0B0B0B] px-5 py-24 sm:px-8 lg:px-12">
-      <div className="mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-2">
+    <section className="relative border-y border-white/[0.06] bg-[#0B0B0B] px-5 py-10 sm:px-8 sm:py-12 md:py-14 lg:px-12 lg:py-16 xl:py-20">
+      <div className="mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-2 lg:gap-12">
         <Reveal direction="left">
           <div className="relative overflow-hidden rounded-[2rem] border border-[#D4AF37]/20 bg-gradient-to-br from-[#1D190F] to-[#0B0B0B] p-8 sm:p-12">
             <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-[#D4AF37]/10 blur-[80px]" />

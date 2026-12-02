@@ -15,12 +15,12 @@ import Reveal from "../components/reveal";
 
 function AboutHero() {
   return (
-    <section className="relative isolate overflow-hidden px-5 pb-24 pt-24 sm:px-8 sm:pt-28 lg:px-12 lg:pb-32">
+    <section className="relative isolate overflow-hidden px-5 pb-14 pt-16 sm:px-8 sm:pb-16 sm:pt-20 lg:px-12 lg:py-20">
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_30%,rgba(212,175,55,0.14),transparent_60%)]" />
       <div className="absolute -left-40 top-20 h-80 w-80 rounded-full bg-[#D4AF37]/10 blur-[120px]" />
       <div className="absolute -right-40 bottom-0 h-80 w-80 rounded-full bg-[#D4AF37]/10 blur-[120px]" />
 
-      <div className="relative mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-2">
+      <div className="relative mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-2 lg:gap-12">
         <Reveal direction="left">
           <div>
             <span className="inline-flex items-center gap-2 rounded-full border border-[#D4AF37]/30 bg-[#D4AF37]/10 px-4 py-2 text-xs font-bold uppercase tracking-[0.2em] text-[#F1CB7E]">

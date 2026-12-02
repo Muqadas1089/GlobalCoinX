@@ -1,7 +1,7 @@
 
 import { Sparkles, ShieldCheck, ArrowUpRight } from "lucide-react";
 import Reveal from "../components/reveal";
-import PackageCard, { type PackageItem } from "./package-card";
+import { type PackageItem } from "./package-card";
 
 const DUMMY_PACKAGES: PackageItem[] = [
   {
@@ -60,7 +60,7 @@ function PackagesList() {
   return (
     <section
       id="available-packages"
-      className="relative isolate overflow-hidden bg-[#050505] px-5 py-24 sm:py-28"
+      className="relative isolate overflow-hidden bg-[#050505] px-5 py-10 sm:py-12 md:py-14 lg:py-16 xl:py-20"
     >
       {/* Background */}
       <div className="pointer-events-none absolute inset-0 -z-10">
@@ -72,7 +72,7 @@ function PackagesList() {
       <div className="relative mx-auto max-w-7xl">
         {/* Heading */}
         <Reveal>
-          <div className="mx-auto mb-16 max-w-2xl text-center">
+          <div className="mx-auto mb-10 max-w-2xl text-center sm:mb-12 lg:mb-14">
             <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#D4AF37]/25 bg-[#D4AF37]/[0.06] px-4 py-2">
               <Sparkles size={13} className="text-[#F1CB7E]" />
               <span className="text-[10px] font-semibold tracking-[0.25em] text-[#F1CB7E]">
@@ -214,7 +214,7 @@ function PackagesList() {
 
         {/* Bottom Note */}
         <Reveal>
-          <div className="mt-14 flex flex-col items-center justify-center gap-3 text-center">
+          <div className="mt-8 flex flex-col items-center justify-center gap-3 text-center sm:mt-10 lg:mt-12">
             <div className="h-px w-20 bg-gradient-to-r from-transparent via-[#D4AF37]/60 to-transparent" />
 
             <p className="max-w-2xl text-xs leading-7 text-[#777064]">

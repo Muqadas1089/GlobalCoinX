@@ -5,14 +5,14 @@ import Reveal from "../components/reveal";
 
 function PackagesCTA() {
   return (
-    <section className="relative overflow-hidden bg-[#050505] px-5 py-24">
+    <section className="relative overflow-hidden bg-[#050505] px-5 py-10 sm:py-12 md:py-14 lg:py-16 xl:py-20">
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute left-1/2 top-1/2 h-80 w-[650px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#D4AF37]/10 blur-[110px]" />
       </div>
 
       <div className="relative mx-auto max-w-5xl">
         <Reveal>
-          <div className="relative overflow-hidden rounded-[2rem] border border-[#D4AF37]/30 bg-gradient-to-br from-[#1B1810] via-[#11100D] to-[#090909] px-7 py-14 text-center shadow-[0_20px_80px_rgba(0,0,0,0.45)] sm:px-14 sm:py-20">
+          <div className="relative overflow-hidden rounded-[2rem] border border-[#D4AF37]/30 bg-gradient-to-br from-[#1B1810] via-[#11100D] to-[#090909] px-7 py-12 text-center shadow-[0_20px_80px_rgba(0,0,0,0.45)] sm:px-14 sm:py-14 lg:py-16">
             <div className="absolute -right-20 -top-20 h-56 w-56 rounded-full border border-[#D4AF37]/10" />
             <div className="absolute -bottom-28 -left-20 h-64 w-64 rounded-full border border-[#D4AF37]/10" />
 

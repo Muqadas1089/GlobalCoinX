@@ -30,12 +30,12 @@ const benefits = [
 
 function PackageBenefits() {
   return (
-    <section className="relative overflow-hidden bg-[#0B0B0B] px-5 py-24">
+    <section className="relative overflow-hidden bg-[#0B0B0B] px-5 py-10 sm:py-12 md:py-14 lg:py-16 xl:py-20">
       <div className="pointer-events-none absolute left-1/2 top-0 h-64 w-[600px] -translate-x-1/2 rounded-full bg-[#D4AF37]/[0.06] blur-[100px]" />
 
       <div className="relative mx-auto max-w-7xl">
         <Reveal>
-          <div className="mx-auto mb-14 max-w-2xl text-center">
+          <div className="mx-auto mb-8 max-w-2xl text-center sm:mb-10 lg:mb-12">
             <span className="text-xs font-semibold tracking-[0.25em] text-[#D4AF37]">
               A CLEARER EXPERIENCE
             </span>
@@ -53,7 +53,7 @@ function PackageBenefits() {
         </Reveal>
 
         <div className="grid gap-5 md:grid-cols-3">
-          {benefits.map((benefit, index) => {
+          {benefits.map((benefit) => {
             const Icon = benefit.icon;
 
             return (

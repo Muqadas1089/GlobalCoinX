@@ -21,11 +21,11 @@ function ContactForm() {
   return (
     <section
       id="contact-form"
-      className="relative overflow-hidden bg-[#0A0A0A] px-5 py-24 lg:py-32"
+      className="relative overflow-hidden bg-[#0A0A0A] px-5 py-10 sm:py-12 md:py-14 lg:py-16 xl:py-20"
     >
       <div className="pointer-events-none absolute -left-40 top-20 h-96 w-96 rounded-full bg-[#D4AF37]/[0.05] blur-[130px]" />
 
-      <div className="relative mx-auto grid max-w-7xl gap-14 lg:grid-cols-[0.75fr_1.25fr] lg:gap-24">
+      <div className="relative mx-auto grid max-w-7xl gap-8 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
         <Reveal>
           <div className="lg:sticky lg:top-32 lg:self-start">
             <span className="text-xs font-bold tracking-[0.25em] text-[#D4AF37]">
@@ -43,7 +43,7 @@ function ContactForm() {
               we're ready to listen.
             </p>
 
-            <div className="mt-12 space-y-7">
+            <div className="mt-8 space-y-6 sm:mt-10">
               <div className="flex items-start gap-4">
                 <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#D4AF37]/25 bg-[#D4AF37]/[0.07] text-[#F1CB7E]">
                   <Mail size={20} />
@@ -74,7 +74,7 @@ function ContactForm() {
               </div>
             </div>
 
-            <div className="mt-14 border-l-2 border-[#D4AF37] pl-5">
+            <div className="mt-10 border-l-2 border-[#D4AF37] pl-5">
               <p className="text-sm italic leading-7 text-[#9A9488]">
                 "A good conversation can make everything clearer."
               </p>
@@ -87,7 +87,7 @@ function ContactForm() {
             <div className="absolute right-0 top-0 h-64 w-64 rounded-full bg-[#D4AF37]/[0.04] blur-[90px]" />
 
             <div className="relative">
-              <div className="mb-10 flex items-center justify-between border-b border-white/10 pb-6">
+              <div className="mb-7 flex items-center justify-between border-b border-white/10 pb-5">
                 <div>
                   <p className="text-xs font-bold tracking-[0.2em] text-[#D4AF37]">
                     CONTACT FORM

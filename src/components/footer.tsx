@@ -34,14 +34,14 @@ function Footer() {
   }, []);
 
   return (
-    <footer className="relative mt-20 overflow-hidden border-t border-[#D4AF37]/30 bg-[#050505]">
+    <footer className="relative mt-8 overflow-hidden border-t border-[#D4AF37]/30 bg-[#050505] sm:mt-10">
 
       <div className="pointer-events-none absolute -top-40 left-1/4 h-80 w-80 rounded-full bg-[#D4AF37]/10 blur-[120px]" />
       <div className="pointer-events-none absolute -right-32 top-20 h-72 w-72 rounded-full bg-[#9A6B24]/10 blur-[110px]" />
       <div className="pointer-events-none absolute bottom-0 left-1/2 h-60 w-96 -translate-x-1/2 rounded-full bg-[#D4AF37]/5 blur-[100px]" />
 
       {/* Footer Main */}
-      <div className="relative mx-auto grid max-w-[1400px] gap-12 px-6 py-16 md:grid-cols-2 lg:grid-cols-4 lg:px-12">
+      <div className="relative mx-auto grid max-w-[1400px] gap-8 px-6 py-12 sm:gap-10 sm:py-14 md:grid-cols-2 lg:grid-cols-4 lg:px-12 lg:py-16">
 
         {/* Brand */}
         <div className="lg:col-span-2">

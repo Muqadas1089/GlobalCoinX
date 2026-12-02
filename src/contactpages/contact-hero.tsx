@@ -45,7 +45,7 @@ function ContactHero() {
 
       <div className="mx-auto max-w-7xl px-5">
         {/* Hero Main */}
-        <div className="grid min-h-[690px] items-center gap-12 py-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-8 lg:py-20">
+        <div className="grid min-h-[560px] items-center gap-8 py-10 sm:min-h-[600px] sm:py-12 lg:min-h-[640px] lg:grid-cols-[1.05fr_0.95fr] lg:gap-8 lg:py-14">
           {/* Left Content */}
           <div className="relative z-10">
             <Reveal>
@@ -155,7 +155,7 @@ function ContactHero() {
 
         {/* Bottom Contact Details */}
         <Reveal>
-          <div className="grid gap-6 border-t border-white/10 py-8 sm:grid-cols-2 sm:items-center lg:grid-cols-3">
+          <div className="grid gap-5 border-t border-white/10 py-6 sm:grid-cols-2 sm:items-center sm:py-7 lg:grid-cols-3">
             <div className="flex items-center gap-4">
               <Mail className="text-[#D4AF37]" size={20} />
               <div>

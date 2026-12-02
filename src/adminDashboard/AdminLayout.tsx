@@ -144,7 +144,7 @@ function AdminLayout() {
           </div>
         </header>
 
-        <main className="p-5 sm:p-8">
+        <main className="p-4 sm:p-6 lg:p-8">
           <Outlet />
         </main>
       </div>

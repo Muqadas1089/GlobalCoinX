@@ -26,8 +26,8 @@ const features = [
 
 function PlatformFeatures() {
   return (
-    <section className="relative px-5 py-24 sm:px-8 lg:px-12">
-      <div className="mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-[0.8fr_1.2fr]">
+    <section className="relative px-5 py-10 sm:px-8 sm:py-12 md:py-14 lg:px-12 lg:py-16 xl:py-20">
+      <div className="mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-12">
         <Reveal direction="left">
           <div>
             <span className="text-xs font-bold uppercase tracking-[0.25em] text-[#D4AF37]">

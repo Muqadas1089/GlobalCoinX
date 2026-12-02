@@ -69,13 +69,13 @@ function Features() {
   return (
     <section
       ref={sectionRef}
-      className="relative overflow-hidden px-6 py-24 lg:px-12"
+      className="relative overflow-hidden px-6 py-10 sm:py-12 md:py-14 lg:px-12 lg:py-16 xl:py-20"
     >
       <div className="pointer-events-none absolute left-1/2 top-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-gold/5 blur-[100px]" />
 
       <div className="relative mx-auto max-w-[1400px]">
         <div
-          className="mx-auto mb-16 max-w-2xl text-center"
+          className="mx-auto mb-10 max-w-2xl text-center sm:mb-12 lg:mb-14"
           style={revealStyle(0)}
         >
           <p className="text-xs font-bold uppercase tracking-[5px] text-gold">

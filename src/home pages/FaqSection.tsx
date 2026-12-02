@@ -48,11 +48,11 @@ function FaqSection() {
   const [activeIndex, setActiveIndex] = useState<number | null>(0);
 
   return (
-    <section className="relative overflow-hidden bg-[#050505] px-5 py-24 sm:px-8 lg:px-12">
+    <section className="relative overflow-hidden bg-[#050505] px-5 py-10 sm:px-8 sm:py-12 md:py-14 lg:px-12 lg:py-16 xl:py-20">
       <div className="pointer-events-none absolute -left-40 top-20 h-80 w-80 rounded-full bg-[#D4AF37]/[0.07] blur-[120px]" />
       <div className="pointer-events-none absolute -right-40 bottom-0 h-80 w-80 rounded-full bg-[#D4AF37]/[0.06] blur-[120px]" />
 
-      <div className="relative mx-auto grid max-w-7xl items-start gap-14 lg:grid-cols-[0.8fr_1.2fr]">
+      <div className="relative mx-auto grid max-w-7xl items-start gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-12">
         <Reveal direction="left">
           <div className="relative lg:sticky lg:top-28">
             <span className="inline-flex items-center gap-2 rounded-full border border-[#D4AF37]/30 bg-[#D4AF37]/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#F1CB7E]">

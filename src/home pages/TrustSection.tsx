@@ -38,11 +38,11 @@ const trustItems = [
 
 function TrustSection() {
   return (
-    <section className="relative overflow-hidden bg-[#090909] px-5 py-24 sm:px-8 lg:px-12">
+    <section className="relative overflow-hidden bg-[#090909] px-5 py-10 sm:px-8 sm:py-12 md:py-14 lg:px-12 lg:py-16 xl:py-20">
       <div className="pointer-events-none absolute -left-40 top-20 h-80 w-80 rounded-full bg-[#D4AF37]/[0.07] blur-[120px]" />
       <div className="pointer-events-none absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-[#D4AF37]/[0.06] blur-[130px]" />
 
-      <div className="relative mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-[0.9fr_1.1fr]">
+      <div className="relative mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12">
         <Reveal direction="left">
           <div className="relative mx-auto max-w-lg">
             <div className="relative overflow-hidden rounded-[2rem] border border-[#D4AF37]/25 bg-gradient-to-br from-[#211D12] via-[#121212] to-[#080808] p-8 shadow-[0_25px_80px_rgba(0,0,0,0.4)] transition-all duration-500 hover:border-[#D4AF37]/50 sm:p-10">

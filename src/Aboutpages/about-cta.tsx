@@ -5,11 +5,11 @@ import Reveal from "../components/reveal";
 
 function AboutCTA() {
   return (
-    <section className="relative overflow-hidden border-t border-white/[0.06] bg-[#0B0B0B] px-5 py-24 sm:px-8 lg:px-12">
+    <section className="relative overflow-hidden border-t border-white/[0.06] bg-[#0B0B0B] px-5 py-10 sm:px-8 sm:py-12 md:py-14 lg:px-12 lg:py-16 xl:py-20">
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(212,175,55,0.12),transparent_65%)]" />
 
       <Reveal>
-        <div className="group relative mx-auto max-w-5xl overflow-hidden rounded-[2rem] border border-[#D4AF37]/30 bg-gradient-to-br from-[#211C10] via-[#121212] to-[#090909] px-6 py-16 text-center shadow-[0_25px_80px_rgba(0,0,0,0.4)] sm:px-12 sm:py-20">
+        <div className="group relative mx-auto max-w-5xl overflow-hidden rounded-[2rem] border border-[#D4AF37]/30 bg-gradient-to-br from-[#211C10] via-[#121212] to-[#090909] px-6 py-12 text-center shadow-[0_25px_80px_rgba(0,0,0,0.4)] sm:px-12 sm:py-14 lg:py-16">
           <div className="absolute -left-20 -top-20 h-56 w-56 rounded-full bg-[#D4AF37]/10 blur-[80px]" />
           <div className="absolute -bottom-20 -right-20 h-56 w-56 rounded-full bg-[#D4AF37]/10 blur-[80px]" />
 

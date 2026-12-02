@@ -5,7 +5,7 @@ import Reveal from "../components/reveal";
 
 function ContactBottom() {
   return (
-    <section className="relative overflow-hidden bg-[#050505] px-5 py-20 sm:py-28">
+    <section className="relative overflow-hidden bg-[#050505] px-5 py-10 sm:py-12 md:py-14 lg:py-16 xl:py-20">
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute bottom-0 left-1/2 h-80 w-80 -translate-x-1/2 rounded-full bg-[#D4AF37]/[0.07] blur-[120px]" />
       </div>

@@ -57,7 +57,7 @@ function HowItWorks() {
   return (
     <section
       ref={sectionRef}
-      className="relative overflow-hidden bg-[#050505] px-5 py-24 sm:px-8 lg:px-16"
+      className="relative overflow-hidden bg-[#050505] px-5 py-10 sm:px-8 sm:py-12 md:py-14 lg:px-16 lg:py-16 xl:py-20"
     >
       <div className="pointer-events-none absolute -left-40 top-20 h-80 w-80 rounded-full bg-[#D4AF37]/10 blur-[120px]" />
       <div className="pointer-events-none absolute -right-40 bottom-0 h-80 w-80 rounded-full bg-[#D4AF37]/10 blur-[120px]" />
@@ -66,7 +66,7 @@ function HowItWorks() {
 
       <div className="relative mx-auto max-w-7xl">
         <div
-          className={`mx-auto mb-20 max-w-2xl text-center transition-all duration-1000 ${
+          className={`mx-auto mb-10 max-w-2xl text-center transition-all duration-1000 sm:mb-12 lg:mb-16 ${
             visible
               ? "translate-y-0 opacity-100"
               : "translate-y-10 opacity-0"

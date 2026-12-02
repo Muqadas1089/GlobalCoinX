@@ -11,14 +11,14 @@ import Reveal from "../components/reveal";
 
 function FinalCTA() {
   return (
-    <section className="relative isolate overflow-hidden bg-[#080808] px-5 py-24 sm:px-8 lg:px-12">
+    <section className="relative isolate overflow-hidden bg-[#080808] px-5 py-10 sm:px-8 sm:py-12 md:py-14 lg:px-12 lg:py-16 xl:py-20">
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(212,175,55,0.16),transparent_65%)]" />
 
       <div className="pointer-events-none absolute -left-32 top-10 h-80 w-80 rounded-full bg-[#D4AF37]/10 blur-[120px]" />
       <div className="pointer-events-none absolute -right-32 bottom-0 h-80 w-80 rounded-full bg-[#D4AF37]/10 blur-[120px]" />
 
       <Reveal className="relative mx-auto max-w-6xl">
-        <div className="group relative overflow-hidden rounded-[2rem] border border-[#D4AF37]/30 bg-gradient-to-br from-[#211C10] via-[#111111] to-[#080808] px-6 py-16 text-center shadow-[0_25px_100px_rgba(0,0,0,0.5)] sm:px-12 sm:py-20 lg:px-20">
+        <div className="group relative overflow-hidden rounded-[2rem] border border-[#D4AF37]/30 bg-gradient-to-br from-[#211C10] via-[#111111] to-[#080808] px-6 py-12 text-center shadow-[0_25px_100px_rgba(0,0,0,0.5)] sm:px-12 sm:py-14 lg:px-20 lg:py-16">
           {/* Background Effects */}
           <div className="pointer-events-none absolute -left-24 -top-24 h-72 w-72 rounded-full bg-[#D4AF37]/10 blur-[90px] transition-all duration-700 group-hover:bg-[#D4AF37]/20" />
           <div className="pointer-events-none absolute -bottom-24 -right-24 h-72 w-72 rounded-full bg-[#D4AF37]/10 blur-[90px] transition-all duration-700 group-hover:bg-[#D4AF37]/20" />

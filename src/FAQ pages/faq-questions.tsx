@@ -116,13 +116,13 @@ function FaqQuestions() {
   return (
     <section
       id="faq-questions"
-      className="relative overflow-hidden bg-[#0A0A0A] px-5 py-24 lg:py-28"
+      className="relative overflow-hidden bg-[#0A0A0A] px-5 py-10 sm:py-12 md:py-14 lg:py-16 xl:py-20"
     >
       <div className="pointer-events-none absolute -right-40 top-20 h-96 w-96 rounded-full bg-[#D4AF37]/[0.05] blur-[120px]" />
 
       <div className="relative mx-auto max-w-7xl">
         <Reveal>
-          <div className="mb-14 flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+          <div className="mb-8 flex flex-col justify-between gap-6 lg:mb-12 lg:flex-row lg:items-end">
             <div>
               <span className="text-xs font-bold tracking-[0.25em] text-[#D4AF37]">
                 FREQUENTLY ASKED QUESTIONS
@@ -151,7 +151,7 @@ function FaqQuestions() {
           </div>
         </Reveal>
 
-        <div className="grid gap-10 lg:grid-cols-[250px_1fr] lg:gap-14">
+        <div className="grid gap-6 lg:grid-cols-[250px_1fr] lg:gap-10">
           <Reveal>
             <aside className="h-fit rounded-2xl border border-white/10 bg-[#111111] p-4 lg:sticky lg:top-28">
               <p className="mb-4 px-3 text-[10px] font-bold tracking-[0.2em] text-[#777168]">

@@ -13,7 +13,7 @@ function FaqHero() {
   const [search, setSearch] = useState("");
 
   return (
-    <section className="relative isolate overflow-hidden bg-[#050505] px-5 pb-20 pt-20 sm:pt-24 lg:pb-28">
+    <section className="relative isolate overflow-hidden bg-[#050505] px-5 pb-12 pt-12 sm:pb-14 sm:pt-14 md:pb-16 md:pt-16 lg:pb-20 lg:pt-20">
       <div className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute -left-40 top-10 h-96 w-96 rounded-full bg-[#D4AF37]/10 blur-[130px]" />
         <div className="absolute -right-20 top-20 h-80 w-80 rounded-full bg-[#D4AF37]/10 blur-[120px]" />
@@ -21,7 +21,7 @@ function FaqHero() {
       </div>
 
       <div className="mx-auto max-w-7xl">
-        <div className="grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
+        <div className="grid items-center gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
           <Reveal>
             <div>
               <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-[#D4AF37]/25 bg-[#D4AF37]/[0.07] px-4 py-2 text-xs font-semibold tracking-[0.18em] text-[#F1CB7E]">
@@ -95,7 +95,7 @@ function FaqHero() {
                     </span>
                   </div>
 
-                  <div className="my-12 flex justify-center">
+                  <div className="my-8 flex justify-center sm:my-10">
                     <div className="relative flex h-44 w-44 items-center justify-center rounded-full border border-[#D4AF37]/40 bg-gradient-to-br from-[#D4AF37]/20 via-[#1A1A1A] to-[#080808] shadow-[0_0_70px_rgba(212,175,55,0.12)]">
                       <div className="absolute inset-3 rounded-full border border-[#D4AF37]/20" />
                       <div className="flex h-28 w-28 items-center justify-center rounded-full border border-[#F1CB7E]/50 bg-[#D4AF37]/10">
